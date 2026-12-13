@@ -1,0 +1,1 @@
+"""Permission-checked application services."""
